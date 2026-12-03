@@ -51,7 +51,4 @@ npm install
 npm run dev
 ```
 
-## 说明
 
-- `conf/app_config.yaml` 中的 IP、库密码、LLM API Key 已替换为占位值，部署前需按本地环境填写。
-- `conf/meta_config.yaml` 定义了示例数仓（订单、客户、地区、商品等维度表）的表与字段元数据，可按自己的库改写。
